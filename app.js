@@ -1,0 +1,1 @@
+document.getElementById('app').innerHTML='<h1>Irregular Verbs Challenge</h1><p>Version PWA prête à installer.</p>';

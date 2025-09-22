@@ -1,0 +1,554 @@
+[
+  {
+    "infinitive": "the",
+    "past": "most common irregular verbs",
+    "participle": "list",
+    "fr": "The"
+  },
+  {
+    "infinitive": "be",
+    "past": "was/were",
+    "participle": "been",
+    "fr": "Être"
+  },
+  {
+    "infinitive": "bear",
+    "past": "bore",
+    "participle": "born",
+    "fr": "Porter"
+  },
+  {
+    "infinitive": "beat",
+    "past": "beat",
+    "participle": "beaten",
+    "fr": "Battre"
+  },
+  {
+    "infinitive": "become",
+    "past": "became",
+    "participle": "become",
+    "fr": "Devenir"
+  },
+  {
+    "infinitive": "begin",
+    "past": "began",
+    "participle": "begun",
+    "fr": "Commencer"
+  },
+  {
+    "infinitive": "bet",
+    "past": "bet",
+    "participle": "bet",
+    "fr": "Parier"
+  },
+  {
+    "infinitive": "bite",
+    "past": "bit",
+    "participle": "bitten",
+    "fr": "Mordre"
+  },
+  {
+    "infinitive": "blow",
+    "past": "blew",
+    "participle": "blown",
+    "fr": "Souffler"
+  },
+  {
+    "infinitive": "broadcast",
+    "past": "broadcast ed broadcast",
+    "participle": "ed",
+    "fr": "Diffuser"
+  },
+  {
+    "infinitive": "break",
+    "past": "broke",
+    "participle": "broken",
+    "fr": "Casser"
+  },
+  {
+    "infinitive": "bring",
+    "past": "brought",
+    "participle": "brought",
+    "fr": "Apporter"
+  },
+  {
+    "infinitive": "build",
+    "past": "built",
+    "participle": "built",
+    "fr": "Construire"
+  },
+  {
+    "infinitive": "burn",
+    "past": "burned/ burnt burned/",
+    "participle": "burnt",
+    "fr": "Brûler"
+  },
+  {
+    "infinitive": "buy",
+    "past": "bought",
+    "participle": "bought",
+    "fr": "Acheter"
+  },
+  {
+    "infinitive": "can",
+    "past": "could",
+    "participle": "could",
+    "fr": "Pouvoir"
+  },
+  {
+    "infinitive": "catch",
+    "past": "caught",
+    "participle": "caught",
+    "fr": "Attraper"
+  },
+  {
+    "infinitive": "choose",
+    "past": "chose",
+    "participle": "chosen",
+    "fr": "Choisir"
+  },
+  {
+    "infinitive": "come",
+    "past": "came",
+    "participle": "come",
+    "fr": "Venir"
+  },
+  {
+    "infinitive": "cost",
+    "past": "cost",
+    "participle": "cost",
+    "fr": "Coûter"
+  },
+  {
+    "infinitive": "cut",
+    "past": "cut",
+    "participle": "cut",
+    "fr": "Couper"
+  },
+  {
+    "infinitive": "do",
+    "past": "did",
+    "participle": "done",
+    "fr": "Faire"
+  },
+  {
+    "infinitive": "draw",
+    "past": "drew",
+    "participle": "drawn",
+    "fr": "Dessiner"
+  },
+  {
+    "infinitive": "dream",
+    "past": "dreamed/ dreamt dreamed/",
+    "participle": "dreamt",
+    "fr": "Rêver"
+  },
+  {
+    "infinitive": "drink",
+    "past": "drank",
+    "participle": "drunk",
+    "fr": "Boire"
+  },
+  {
+    "infinitive": "drive",
+    "past": "drove",
+    "participle": "driven",
+    "fr": "Conduire"
+  },
+  {
+    "infinitive": "eat",
+    "past": "ate",
+    "participle": "eaten",
+    "fr": "Manger"
+  },
+  {
+    "infinitive": "fall",
+    "past": "fell",
+    "participle": "fallen",
+    "fr": "Tomber"
+  },
+  {
+    "infinitive": "feed",
+    "past": "fed",
+    "participle": "fed",
+    "fr": "Nourrir"
+  },
+  {
+    "infinitive": "feel",
+    "past": "felt",
+    "participle": "felt",
+    "fr": "Ressentir"
+  },
+  {
+    "infinitive": "fight",
+    "past": "fought",
+    "participle": "fought",
+    "fr": "Combattre"
+  },
+  {
+    "infinitive": "find",
+    "past": "found",
+    "participle": "found",
+    "fr": "Trouver"
+  },
+  {
+    "infinitive": "fly",
+    "past": "flew",
+    "participle": "flown",
+    "fr": "Voler"
+  },
+  {
+    "infinitive": "forget",
+    "past": "forgot",
+    "participle": "forgotten",
+    "fr": "Oublier"
+  },
+  {
+    "infinitive": "freeze",
+    "past": "froze",
+    "participle": "frozen",
+    "fr": "Geler"
+  },
+  {
+    "infinitive": "get",
+    "past": "got",
+    "participle": "got",
+    "fr": "Obtenir"
+  },
+  {
+    "infinitive": "give",
+    "past": "gave",
+    "participle": "given",
+    "fr": "Donner"
+  },
+  {
+    "infinitive": "go",
+    "past": "went",
+    "participle": "gone",
+    "fr": "Aller"
+  },
+  {
+    "infinitive": "grow",
+    "past": "grew",
+    "participle": "grown",
+    "fr": "Grandir"
+  },
+  {
+    "infinitive": "hang",
+    "past": "hanged/ hung hanged/",
+    "participle": "hung",
+    "fr": "Pendre"
+  },
+  {
+    "infinitive": "have",
+    "past": "had",
+    "participle": "had",
+    "fr": "Avoir"
+  },
+  {
+    "infinitive": "hear",
+    "past": "heard",
+    "participle": "heard",
+    "fr": "Entendre"
+  },
+  {
+    "infinitive": "hide",
+    "past": "hid",
+    "participle": "hidden",
+    "fr": "Cacher"
+  },
+  {
+    "infinitive": "hit",
+    "past": "hit",
+    "participle": "hit",
+    "fr": "Frapper"
+  },
+  {
+    "infinitive": "hold",
+    "past": "held",
+    "participle": "held",
+    "fr": "Tenir"
+  },
+  {
+    "infinitive": "hurt",
+    "past": "hurt",
+    "participle": "hurt",
+    "fr": "Blesser"
+  },
+  {
+    "infinitive": "keep",
+    "past": "kept",
+    "participle": "kept",
+    "fr": "Garder"
+  },
+  {
+    "infinitive": "know",
+    "past": "knew known lead led",
+    "participle": "led",
+    "fr": "Savoir"
+  },
+  {
+    "infinitive": "learn",
+    "past": "learned/ learnt learned/",
+    "participle": "learnt",
+    "fr": "Apprendre"
+  },
+  {
+    "infinitive": "leave",
+    "past": "left",
+    "participle": "left",
+    "fr": "Quitter"
+  },
+  {
+    "infinitive": "lend",
+    "past": "lent",
+    "participle": "lent",
+    "fr": "Prêter"
+  },
+  {
+    "infinitive": "let",
+    "past": "let",
+    "participle": "let",
+    "fr": "Laisser"
+  },
+  {
+    "infinitive": "lie",
+    "past": "lay",
+    "participle": "lain",
+    "fr": "S’allonger"
+  },
+  {
+    "infinitive": "lose",
+    "past": "lost",
+    "participle": "lost",
+    "fr": "Perdre"
+  },
+  {
+    "infinitive": "make",
+    "past": "made",
+    "participle": "made",
+    "fr": "Faire"
+  },
+  {
+    "infinitive": "mean",
+    "past": "meant",
+    "participle": "meant",
+    "fr": "Signifier"
+  },
+  {
+    "infinitive": "meet",
+    "past": "met",
+    "participle": "met",
+    "fr": "Rencontrer"
+  },
+  {
+    "infinitive": "pay",
+    "past": "paid",
+    "participle": "paid",
+    "fr": "Payer"
+  },
+  {
+    "infinitive": "put",
+    "past": "put",
+    "participle": "put",
+    "fr": "Mettre"
+  },
+  {
+    "infinitive": "read",
+    "past": "read",
+    "participle": "read",
+    "fr": "Lire"
+  },
+  {
+    "infinitive": "ride",
+    "past": "rode",
+    "participle": "ridden",
+    "fr": "Monter"
+  },
+  {
+    "infinitive": "ring",
+    "past": "rang",
+    "participle": "rung",
+    "fr": "Sonne"
+  },
+  {
+    "infinitive": "rise",
+    "past": "rose",
+    "participle": "risen",
+    "fr": "Se lever"
+  },
+  {
+    "infinitive": "run",
+    "past": "ran",
+    "participle": "run",
+    "fr": "Courir"
+  },
+  {
+    "infinitive": "say",
+    "past": "said",
+    "participle": "said",
+    "fr": "Dire"
+  },
+  {
+    "infinitive": "see",
+    "past": "saw",
+    "participle": "seen",
+    "fr": "Voir"
+  },
+  {
+    "infinitive": "sell",
+    "past": "sold",
+    "participle": "sold",
+    "fr": "Vendre"
+  },
+  {
+    "infinitive": "send",
+    "past": "sent",
+    "participle": "sent",
+    "fr": "Envoyer"
+  },
+  {
+    "infinitive": "set",
+    "past": "set",
+    "participle": "set",
+    "fr": "Poser"
+  },
+  {
+    "infinitive": "shoot",
+    "past": "shot",
+    "participle": "shot",
+    "fr": "Tirer"
+  },
+  {
+    "infinitive": "show",
+    "past": "showed",
+    "participle": "shown",
+    "fr": "Montrer"
+  },
+  {
+    "infinitive": "shut",
+    "past": "shut",
+    "participle": "shut",
+    "fr": "Fermer"
+  },
+  {
+    "infinitive": "sing",
+    "past": "sang",
+    "participle": "sung",
+    "fr": "Chanter"
+  },
+  {
+    "infinitive": "sink",
+    "past": "sank",
+    "participle": "sunk",
+    "fr": "Couler"
+  },
+  {
+    "infinitive": "sit",
+    "past": "sat",
+    "participle": "sat",
+    "fr": "S’asseoir"
+  },
+  {
+    "infinitive": "sleep",
+    "past": "slept",
+    "participle": "slept",
+    "fr": "Dormir"
+  },
+  {
+    "infinitive": "speak",
+    "past": "spoke",
+    "participle": "spoken",
+    "fr": "Parler"
+  },
+  {
+    "infinitive": "spend",
+    "past": "spent",
+    "participle": "spent",
+    "fr": "Dépenser"
+  },
+  {
+    "infinitive": "stand",
+    "past": "stood",
+    "participle": "stood",
+    "fr": "Se tenir"
+  },
+  {
+    "infinitive": "steal",
+    "past": "stole",
+    "participle": "stolen",
+    "fr": "Voler"
+  },
+  {
+    "infinitive": "stick",
+    "past": "stuck",
+    "participle": "stuck",
+    "fr": "Coller"
+  },
+  {
+    "infinitive": "swim",
+    "past": "swam",
+    "participle": "swum",
+    "fr": "Nager"
+  },
+  {
+    "infinitive": "understand",
+    "past": "understood",
+    "participle": "understood",
+    "fr": "Comprendre"
+  },
+  {
+    "infinitive": "take",
+    "past": "took",
+    "participle": "taken",
+    "fr": "Prendre"
+  },
+  {
+    "infinitive": "teach",
+    "past": "taught",
+    "participle": "taught",
+    "fr": "Enseigner"
+  },
+  {
+    "infinitive": "tell",
+    "past": "told",
+    "participle": "told",
+    "fr": "Raconter"
+  },
+  {
+    "infinitive": "think",
+    "past": "thought",
+    "participle": "thought",
+    "fr": "Penser"
+  },
+  {
+    "infinitive": "throw",
+    "past": "threw",
+    "participle": "thrown",
+    "fr": "Jeter"
+  },
+  {
+    "infinitive": "wake",
+    "past": "woke",
+    "participle": "woken",
+    "fr": "Réveiller"
+  },
+  {
+    "infinitive": "wear",
+    "past": "wore",
+    "participle": "worn",
+    "fr": "Porter"
+  },
+  {
+    "infinitive": "win",
+    "past": "won",
+    "participle": "won",
+    "fr": "Gagner"
+  },
+  {
+    "infinitive": "write",
+    "past": "wrote",
+    "participle": "written",
+    "fr": "Écrire"
+  }
+]
